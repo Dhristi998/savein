@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy: #0D1B2A;
+  --navy-mid: #1A2E42;
+  --navy-light: #243D56;
+  --white: #F8F7F4;
+  --off-white: #EEF0EC;
+  --sage: #6B9E78;
+  --sage-light: #8BB898;
+  --gold: #C9A84C;
+  --gold-light: #DFC070;
+  --text-muted: #8A9BAA;
+  --border: rgba(255,255,255,0.08);
+  --border-light: rgba(13,27,42,0.1);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--white);
+  color: var(--navy);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 { font-family: 'DM Serif Display', serif; font-weight: 400; }
+
+button, input, select, textarea { font-family: 'Inter', sans-serif; }

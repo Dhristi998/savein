@@ -260,14 +260,13 @@ export default function App() {
       {/* PRICING */}
       <section className="section pricing" id="pricing">
         <div className="section-eyebrow">Plans</div>
-        <h2 className="section-title">Flexible care,<br />transparent pricing.</h2>
-        <p className="section-sub">Choose a monthly plan or pay per visit. No lock-in, no hidden charges.</p>
+        <h2 className="section-title">Flexible care,<br />right for your family.</h2>
+        <p className="section-sub">Choose a plan that fits your parent's needs. No lock-in, no hidden charges.</p>
         <div className="plans-grid">
           <div className="plan-card">
             <span className="plan-badge">Basic</span>
             <h3>Essential Cover</h3>
-            <div className="plan-price">₹2,999</div>
-            <div className="plan-period">per month</div>
+
             <ul className="plan-features">
               <li>24/7 helpline access</li>
               <li>Monthly welfare check-in</li>
@@ -282,8 +281,7 @@ export default function App() {
           <div className="plan-card featured">
             <span className="plan-badge">Most chosen</span>
             <h3 style={{ color: 'var(--white)' }}>Family Plan</h3>
-            <div className="plan-price">₹7,999</div>
-            <div className="plan-period" style={{ color: 'var(--text-muted)' }}>per month</div>
+
             <ul className="plan-features">
               <li>Everything in Basic</li>
               <li>4 companion visits/month</li>
@@ -299,8 +297,7 @@ export default function App() {
           <div className="plan-card">
             <span className="plan-badge">Premium</span>
             <h3>Full Care</h3>
-            <div className="plan-price">₹15k+</div>
-            <div className="plan-period">per month</div>
+
             <ul className="plan-features">
               <li>Everything in Family</li>
               <li>Nurse home visits</li>
@@ -314,9 +311,7 @@ export default function App() {
             </button>
           </div>
         </div>
-        <p style={{ marginTop: 32, fontSize: 13, color: '#8A9BAA' }}>
-          Also available: Pay Per Visit — Nurse ₹500–1,500 · Attendant ₹400–1,000 · Hospital Escort ₹700–2,000
-        </p>
+
       </section>
 
       {/* CONTACT */}

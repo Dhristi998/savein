@@ -3,18 +3,18 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --navy: #0D1B2A;
-  --navy-mid: #1A2E42;
-  --navy-light: #243D56;
-  --white: #F8F7F4;
-  --off-white: #EEF0EC;
-  --sage: #6B9E78;
-  --sage-light: #8BB898;
-  --gold: #C9A84C;
-  --gold-light: #DFC070;
-  --text-muted: #8A9BAA;
-  --border: rgba(255,255,255,0.08);
-  --border-light: rgba(13,27,42,0.1);
+  --navy: #1B2D5B;
+  --navy-mid: #243870;
+  --navy-light: #2E4688;
+  --white: #FFFFFF;
+  --off-white: #F0FAFA;
+  --sage: #2AAFA0;
+  --sage-light: #3DCBBБ;
+  --gold: #F47B20;
+  --gold-light: #F99547;
+  --text-muted: #7A90A8;
+  --border: rgba(255,255,255,0.10);
+  --border-light: rgba(27,45,91,0.10);
 }
 
 html { scroll-behavior: smooth; }

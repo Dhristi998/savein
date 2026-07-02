@@ -18,8 +18,8 @@
   animation: pulse 2s infinite;
 }
 @keyframes pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(107,158,120,0.5); }
-  50% { box-shadow: 0 0 0 6px rgba(107,158,120,0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(42,175,160,0.5); }
+  50% { box-shadow: 0 0 0 6px rgba(42,175,160,0); }
 }
 .nav-links {
   display: flex; align-items: center; gap: 40px; list-style: none;
@@ -122,7 +122,7 @@
   line-height: 1.1; margin-bottom: 20px;
 }
 .section-sub {
-  font-size: 16px; color: #5A7080; line-height: 1.7;
+  font-size: 16px; color: #4A6080; line-height: 1.7;
   max-width: 520px; margin-bottom: 60px; font-weight: 300;
 }
 
@@ -149,7 +149,7 @@
   font-size: 20px; margin-bottom: 12px; line-height: 1.2;
 }
 .service-card p {
-  font-size: 14px; color: #5A7080; line-height: 1.65; font-weight: 300;
+  font-size: 14px; color: #4A6080; line-height: 1.65; font-weight: 300;
 }
 .service-tag {
   display: inline-block; margin-top: 20px;
@@ -215,10 +215,10 @@
   font-size: 42px; color: var(--navy); margin: 20px 0 4px;
 }
 .plan-card.featured .plan-price { color: var(--white); }
-.plan-period { font-size: 13px; color: #8A9BAA; margin-bottom: 32px; }
+.plan-period { font-size: 13px; color: #7A90A8; margin-bottom: 32px; }
 .plan-features { list-style: none; margin-bottom: 40px; }
 .plan-features li {
-  font-size: 14px; color: #4A6070; padding: 10px 0;
+  font-size: 14px; color: #3A5070; padding: 10px 0;
   border-bottom: 1px solid var(--border-light);
   display: flex; align-items: center; gap: 10px;
   font-weight: 300;
@@ -250,7 +250,7 @@
 }
 .contact-info h2 { margin-bottom: 20px; }
 .contact-info p {
-  font-size: 15px; color: #5A7080; line-height: 1.7;
+  font-size: 15px; color: #4A6080; line-height: 1.7;
   font-weight: 300; margin-bottom: 48px;
 }
 .contact-detail {
@@ -268,7 +268,7 @@
 .form-group { display: flex; flex-direction: column; gap: 6px; }
 .form-label {
   font-size: 11px; font-weight: 600; letter-spacing: 0.12em;
-  text-transform: uppercase; color: #8A9BAA;
+  text-transform: uppercase; color: #7A90A8;
 }
 .form-input, .form-select, .form-textarea {
   border: 1px solid var(--border-light);
@@ -330,7 +330,7 @@
 }
 .trust-item {
   display: flex; align-items: center; gap: 12px;
-  font-size: 13px; color: #5A7080; font-weight: 400;
+  font-size: 13px; color: #4A6080; font-weight: 400;
 }
 .trust-icon { color: var(--sage); font-size: 18px; }
 .trust-divider {
